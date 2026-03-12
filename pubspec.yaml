@@ -1,0 +1,41 @@
+name: shared_auto_app
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Core & Auth
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+
+  # Location & Maps (Restored flutter_map and latlong2)
+  geolocator: ^11.0.0
+  flutter_map: ^7.0.0 
+  latlong2: ^0.9.1
+
+  # Local Storage (Restored shared_preferences)
+  shared_preferences: ^2.2.0
+
+  # Deep Linking (Magic Link)
+  app_links: ^6.3.0
+
+  # Phone Calls
+  url_launcher: ^6.2.0
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
